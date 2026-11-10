@@ -275,7 +275,8 @@ export default function HomePage() {
 
         <main className="relative flex-1 my-4 px-6 flex items-center justify-center card-perspective z-20">
           <div className="stack-back absolute w-[88%] h-[450px] bg-slate-800 rounded-[36px] border border-white/10 shadow-2xl"></div>
-          <div ref={cardRefMob} className="stack-top cursor-grab active:cursor-grabbing absolute w-[96%] h-[460px] rounded-[36px] border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden flex flex-col justify-end p-6 ">
+          
+          <div ref={cardRefMob} className="stack-top cursor-grab active:cursor-grabbing absolute w-[96%] h-[460px] rounded-[36px] border border-white/15 shadow-[0_20px_50px_rgba(0,0,0,0.9)] overflow-hidden flex flex-col justify-end p-6 touch-none">
             <div className="absolute inset-0 bg-cover bg-center transition-all duration-700 scale-105 pointer-events-none" style={{ backgroundImage: `url('${currentItem.bg}')` }}></div>
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/50 to-transparent pointer-events-none"></div>
             <div className="absolute top-5 left-5 right-5 flex justify-between items-center z-20">
